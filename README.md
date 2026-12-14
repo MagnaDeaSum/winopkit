@@ -2,7 +2,6 @@
 
 Single file · Pure Go · Zero external dependencies · Integrated operations
 
-**v1.3.0** · Windows amd64 · MIT · Go standard library only · 33 capabilities
 
 > One executable, 20 modules, 13 built-in commands, a localized interactive shell, rollback-capable writes and a dependency-free JSONL database.
 
